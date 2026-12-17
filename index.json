@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "name": {
+    "en": "Kuniklo plugins",
+    "es": "Plugins de Kuniklo"
+  },
+  "description": {
+    "en": "The official catalog of Kuniklo plugins.",
+    "es": "El catálogo oficial de plugins de Kuniklo."
+  },
+  "plugins": []
+}
