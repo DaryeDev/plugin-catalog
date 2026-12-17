@@ -8,5 +8,26 @@
     "en": "The official catalog of Kuniklo plugins.",
     "es": "El catálogo oficial de plugins de Kuniklo."
   },
-  "plugins": []
+  "plugins": [
+    {
+      "id": "me.kuniklo.twitch",
+      "version": "1.0.0",
+      "digest": "1799ba3fcf960a2d1a52c4f88654d4c3517ef9f375eee3ae54f4b003250684d9",
+      "url": "https://github.com/DaryeDev/plugin-catalog/releases/download/me.kuniklo.twitch-1.0.0/me.kuniklo.twitch-1.0.0.kPlugin",
+      "size": 5190,
+      "status": "active",
+      "name": {
+        "en": "Twitch (mock)",
+        "es": "Twitch (mock)"
+      },
+      "description": {
+        "en": "Official mock Twitch chat plugin. Pack signature must be listed in the API.",
+        "es": "Plugin oficial mock de chat de Twitch. La firma del pack debe estar en la API."
+      },
+      "publishedAt": "2026-12-17T05:29:54.761Z",
+      "summary": "Twitch chat for Kuniklo.",
+      "category": "integrations",
+      "icon": "plugins/me.kuniklo.twitch/icon.png"
+    }
+  ]
 }
